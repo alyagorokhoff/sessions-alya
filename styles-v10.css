@@ -746,3 +746,12 @@ button:focus-visible,.reviews-track:focus-visible { outline:1px solid var(--cyan
   .recognition__copy > blockquote, .recognition__copy > .gold-line,
   .presence__copy > .statement--last { text-wrap: balance; }
 }
+
+.invitation .session-price__note {
+  width: min(100%, 630px);
+  max-width: 54ch;
+  margin: -.25rem 0 0;
+  color: #cfc3cb;
+  font-size: clamp(.85rem, 3.5vw, .98rem);
+  line-height: 1.65;
+}
